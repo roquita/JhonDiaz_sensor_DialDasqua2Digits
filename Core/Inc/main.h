@@ -59,8 +59,8 @@ void Error_Handler(void);
 /* Private defines -----------------------------------------------------------*/
 #define PIN_Pin GPIO_PIN_0
 #define PIN_GPIO_Port GPIOA
-#define CH_ACTIVE_Pin GPIO_PIN_1
-#define CH_ACTIVE_GPIO_Port GPIOA
+#define SIG_Pin GPIO_PIN_1
+#define SIG_GPIO_Port GPIOA
 #define TX_Pin GPIO_PIN_2
 #define TX_GPIO_Port GPIOA
 #define RX_Pin GPIO_PIN_3
